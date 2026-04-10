@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "NotesApp",
+			"path": ".."
+		},
+		{
+			"name": "ChromeLab",
+			"path": "../../../../Alpha/django101/LIfe/ChromeLab"
+		}
+	],
+	"settings": {}
+}
